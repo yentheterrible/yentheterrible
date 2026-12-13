@@ -1,41 +1,38 @@
-<img src="assets/header.svg" alt="yen — independent development, systems, interfaces and tooling" width="100%">
+<img src="assets/header.svg" alt="yen / systems, interfaces, tooling" width="100%">
 
-# yen / yentheterrible
+i'm yen. i build interfaces, tools and random projects that usually end up being much bigger than i intended.
 
-I build software with an emphasis on how it works, how it feels, and how well it holds up over time.
+i care about performance, good design and code that doesn't become a problem six months later.
 
-Most of my work involves Luau, TypeScript and Python: interface frameworks, desktop tools, automation and the occasional experiment that turns into a much bigger project.
+[repositories](https://github.com/yentheterrible?tab=repositories) · [portfolio](https://github.com/yentheterrible/portfolio) · [email](mailto:yenthet3rrible@gmail.com)
 
-**[Repositories](https://github.com/yentheterrible?tab=repositories)** · [Portfolio source](https://github.com/yentheterrible/portfolio) · [Monolith documentation](https://monolith.yentheterrible.workers.dev/docs/)
+### stack
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,lua,cs,rust,html,css,git,docker,vscode,discord&perline=6" alt="Python, JavaScript, TypeScript, Lua, C#, Rust, HTML, CSS, Git, Docker, VS Code and Discord">
 
 ---
 
-### 01 / Current work
+### currently working on
 
-<a href="https://github.com/yentheterrible/monolith"><img src="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Monolith-Hub.png" alt="Monolith interface preview" width="100%"></a>
+[**monolith**](https://github.com/yentheterrible/monolith) — a Luau interface library inspired by macOS and Raycast.
 
-**[Monolith](https://github.com/yentheterrible/monolith)**  
-A component-based Luau interface framework. Configurable windows, a coherent visual system, reusable controls and application utilities. Currently in development.
+<a href="https://github.com/yentheterrible/monolith"><img src="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Monolith-Hub.png" alt="Monolith interface" width="100%"></a>
 
-[Source](https://github.com/yentheterrible/monolith) · [Documentation](https://monolith.yentheterrible.workers.dev/docs/) · [Gallery](https://monolith.yentheterrible.workers.dev/docs/gallery/)
+[documentation](https://monolith.yentheterrible.workers.dev/docs/) · [gallery](https://monolith.yentheterrible.workers.dev/docs/gallery/) · [source](https://github.com/yentheterrible/monolith)
 
-### 02 / Selected work
+### other projects
 
-| Project | Description |
+| project | |
 | :--- | :--- |
-| [Portfolio](https://github.com/yentheterrible/portfolio) | Personal site and project showcase. |
-| [Havoc Visual Engine](https://github.com/yentheterrible/havoc-visual-engine) | Local Windows visualization prototype using Python, Qt and WebSockets. |
-| [RL-bot](https://github.com/yentheterrible/RL-bot) | Python bot experimentation using the RLBot framework. |
-| [Havoc Library](https://github.com/yentheterrible/havoc-lib) | Earlier Luau interface framework, now archived. |
-
-### 03 / Approach
-
-- I care about performance, but not at the expense of maintainability.
-- I prefer coherent interfaces over a collection of unrelated features.
-- I would rather automate a repeatable check than debug the same problem twice.
-
-**Working with:** Luau, Python, TypeScript, JavaScript, React, Git.
+| [portfolio](https://github.com/yentheterrible/portfolio) | personal site |
+| [havoc visual engine](https://github.com/yentheterrible/havoc-visual-engine) | windows visualization prototype |
+| [rl-bot](https://github.com/yentheterrible/RL-bot) | rocket league bot experiments |
+| [havoc lib](https://github.com/yentheterrible/havoc-lib) | previous luau ui library (archived) |
 
 ---
 
-<sub>Independent projects by yen. Feedback and reproducible issues are welcome in the relevant repositories.</sub>
+### socials
+
+[tiktok](https://www.tiktok.com/@yentheterrible._) · [second account](https://www.tiktok.com/@frostyyontiktok1) · [email](mailto:yenthet3rrible@gmail.com)
+
+discord: `convictedx`
