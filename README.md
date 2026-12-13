@@ -1,38 +1,42 @@
-<img src="assets/header.svg" alt="yen / systems, interfaces, tooling" width="100%">
+<p align="center">
+  <img src="https://discordpfp.gg/api/assets/chrome-hearts-black-white-woman-collage/preview?variant=full&adult=0" width="100%" alt="Chrome Hearts banner">
+</p>
 
-i'm yen. i build interfaces, tools and random projects that usually end up being much bigger than i intended.
+# Yen
 
-i care about performance, good design and code that doesn't become a problem six months later.
+I build interfaces, tools, and projects that usually end up being much bigger than I intended. I care about performance, good design, and code that remains maintainable.
 
-[repositories](https://github.com/yentheterrible?tab=repositories) · [portfolio](https://github.com/yentheterrible/portfolio) · [email](mailto:yenthet3rrible@gmail.com)
+[Repositories](https://github.com/yentheterrible?tab=repositories) · [Portfolio](https://github.com/yentheterrible/portfolio) · [Email](mailto:yenthet3rrible@gmail.com)
 
-### stack
+### Technologies
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,lua,cs,rust,html,css,git,docker,vscode,discord&perline=6" alt="Python, JavaScript, TypeScript, Lua, C#, Rust, HTML, CSS, Git, Docker, VS Code and Discord">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,lua,cs,rust,html,css,git,docker,vscode,discord" alt="Python, JavaScript, TypeScript, Lua, C#, Rust, HTML, CSS, Git, Docker, VS Code, and Discord">
+</p>
 
 ---
 
-### currently working on
+### Currently Working On
 
-[**monolith**](https://github.com/yentheterrible/monolith) — a Luau interface library inspired by macOS and Raycast.
+[**Monolith**](https://github.com/yentheterrible/monolith) — A Luau interface library inspired by macOS and Raycast.
 
-<a href="https://github.com/yentheterrible/monolith"><img src="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Monolith-Hub.png" alt="Monolith interface" width="100%"></a>
+<a href="https://github.com/yentheterrible/monolith"><img src="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Monolith-Hub.png" alt="Monolith interface preview" width="100%"></a>
 
-[documentation](https://monolith.yentheterrible.workers.dev/docs/) · [gallery](https://monolith.yentheterrible.workers.dev/docs/gallery/) · [source](https://github.com/yentheterrible/monolith)
+[Documentation](https://monolith.yentheterrible.workers.dev/docs/) · [Gallery](https://monolith.yentheterrible.workers.dev/docs/gallery/) · [Source](https://github.com/yentheterrible/monolith)
 
-### other projects
+### Other Projects
 
-| project | |
+| Project | Description |
 | :--- | :--- |
-| [portfolio](https://github.com/yentheterrible/portfolio) | personal site |
-| [havoc visual engine](https://github.com/yentheterrible/havoc-visual-engine) | windows visualization prototype |
-| [rl-bot](https://github.com/yentheterrible/RL-bot) | rocket league bot experiments |
-| [havoc lib](https://github.com/yentheterrible/havoc-lib) | previous luau ui library (archived) |
+| [Portfolio](https://github.com/yentheterrible/portfolio) | Personal website and project showcase. |
+| [Havoc Visual Engine](https://github.com/yentheterrible/havoc-visual-engine) | Windows visualization prototype. |
+| [RL-bot](https://github.com/yentheterrible/RL-bot) | Rocket League bot experiments. |
+| [Havoc Library](https://github.com/yentheterrible/havoc-lib) | Previous Luau UI library (archived). |
 
 ---
 
-### socials
+### Socials & Contact
 
-[tiktok](https://www.tiktok.com/@yentheterrible._) · [second account](https://www.tiktok.com/@frostyyontiktok1) · [email](mailto:yenthet3rrible@gmail.com)
+[TikTok](https://www.tiktok.com/@yentheterrible._) · [Secondary TikTok](https://www.tiktok.com/@frostyyontiktok1) · [Email](mailto:yenthet3rrible@gmail.com)
 
-discord: `convictedx`
+Discord: `convictedx`
