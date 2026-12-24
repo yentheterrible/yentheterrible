@@ -1,40 +1,46 @@
-<p align="center">
-  <img src="https://discordpfp.gg/api/assets/chrome-hearts-black-white-woman-collage/preview?variant=full&adult=0" width="72%" alt="chrome hearts banner">
-</p>
+<div align="center">
+  <img src="https://discordpfp.gg/api/assets/chrome-hearts-black-white-woman-collage/preview?variant=full&adult=0" width="76%" alt="chrome hearts banner">
 
-# hey, i'm yen.
+  <h1>yen.</h1>
 
-i build interfaces, tools, and whatever else catches my interest. most of it starts as a small idea and turns into a much bigger project. i like good design, fast software, and code that's easy to come back to.
+  <p><b>developer — interfaces, tools, and side projects.</b></p>
 
-[portfolio](https://yentheterrible.vercel.app/) · [repositories](https://github.com/yentheterrible?tab=repositories) · [email](mailto:yenthet3rrible@gmail.com)
+  <p>i care as much about how software feels as how it works.<br>
+  most of my projects start small and end up becoming something bigger.</p>
+
+  <p><a href="https://yentheterrible.vercel.app/">portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/yentheterrible?tab=repositories">repositories</a> &nbsp;·&nbsp; <a href="mailto:yenthet3rrible@gmail.com">get in touch</a></p>
+</div>
 
 ## currently building
 
 ### [monolith](https://github.com/yentheterrible/monolith)
 
-a luau interface library with a focus on thoughtful design, customization, and performance. inspired by macos and raycast.
+a component-based luau interface library inspired by macos and raycast. designed for everything from small settings panels to full applications, with reusable components, live themes, and responsive layouts.
 
-<a href="https://github.com/yentheterrible/monolith"><img src="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Monolith-Hub.png" alt="monolith interface preview" width="100%"></a>
+<a href="https://github.com/yentheterrible/monolith"><img src="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Monolith-Hub.png" alt="monolith — session and display settings" width="100%"></a>
 
-[docs](https://monolith.yentheterrible.workers.dev/docs/) · [gallery](https://monolith.yentheterrible.workers.dev/docs/gallery/) · [source](https://github.com/yentheterrible/monolith)
-
-## other work
-
-| project | what it is |
-| :--- | :--- |
-| [portfolio](https://github.com/yentheterrible/portfolio) | my personal site and project showcase |
-| [havoc visual engine](https://github.com/yentheterrible/havoc-visual-engine) | a windows visualization prototype |
-| [rl-bot](https://github.com/yentheterrible/RL-bot) | rocket league bot experiments |
-| [havoc library](https://github.com/yentheterrible/havoc-lib) | my previous luau interface library (archived) |
-
-## things i work with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,js,ts,lua,cs,rust,html,css,git,docker,vscode,discord" alt="python, javascript, typescript, lua, c#, rust, html, css, git, docker, vs code, and discord">
+<p align="center">
+  <a href="https://monolith.yentheterrible.workers.dev/docs/"><b>documentation</b></a> &nbsp;·&nbsp;
+  <a href="https://monolith.yentheterrible.workers.dev/docs/gallery/">gallery</a> &nbsp;·&nbsp;
+  <a href="https://github.com/yentheterrible/monolith">source</a>
+  <br>
+  <sub>currently in active development</sub>
 </p>
 
-## elsewhere
+## selected projects
 
-[tiktok](https://www.tiktok.com/@yentheterrible._) · [secondary tiktok](https://www.tiktok.com/@frostyyontiktok1) · [email](mailto:yenthet3rrible@gmail.com)
+| project | description |
+| :--- | :--- |
+| [**portfolio**](https://github.com/yentheterrible/portfolio) | my personal site and a home for my work |
+| [**monolith docs**](https://github.com/yentheterrible/monolith-docs) | documentation and interface gallery for monolith |
+| [**havoc visual engine**](https://github.com/yentheterrible/havoc-visual-engine) | an experiment in windows visualization |
+| [**rl-bot**](https://github.com/yentheterrible/RL-bot) | rocket league bot experiments |
+| [**havoc library**](https://github.com/yentheterrible/havoc-lib) | my previous luau interface library (archived) |
 
-discord — `convictedx`
+## toolkit
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,lua,cs,rust,html,css,git,docker,vscode,discord" alt="python, javascript, typescript, lua, c#, rust, html, css, git, docker, vs code, and discord">
+
+---
+
+<sub><a href="https://www.tiktok.com/@yentheterrible._">tiktok</a> · <a href="https://www.tiktok.com/@frostyyontiktok1">secondary tiktok</a> · discord: <code>convictedx</code> · <a href="mailto:yenthet3rrible@gmail.com">email</a></sub>
