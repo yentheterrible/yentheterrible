@@ -17,7 +17,13 @@
 
 a component-based luau interface library inspired by macos and raycast. designed for everything from small settings panels to full applications, with reusable components, live themes, and responsive layouts.
 
-<a href="https://github.com/yentheterrible/monolith"><img src="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Monolith-Hub.png" alt="monolith — session and display settings" width="100%"></a>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Encore.png"><img src="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Encore.png" width="49%" alt="encore — audio and display controls"></a>
+  <a href="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Axiom.png"><img src="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Axiom.png" width="49%" alt="axiom — light theme and keybinds"></a>
+  <br>
+  <a href="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Obsidian.png"><img src="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Obsidian.png" width="49%" alt="obsidian — inventory and equipment"></a>
+  <a href="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Color-Editor.png"><img src="https://raw.githubusercontent.com/yentheterrible/monolith/main/docs/previews/Color-Editor.png" width="49%" alt="color editor — channels and presets"></a>
+</p>
 
 <p align="center">
   <a href="https://monolith.yentheterrible.workers.dev/docs/"><b>documentation</b></a> &nbsp;·&nbsp;
